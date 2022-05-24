@@ -1,8 +1,8 @@
 ## Semicolon TEAM
 * [Member](https://github.com/codestates/NoStanding/wiki/Member)
-* [Team Rule]
+* [Team Rule](https://github.com/codestates/NoStanding/wiki/Team-Rule)
 ## Defat
-* [INFO]
+* [INFO](https://github.com/codestates/NoStanding/wiki/Info)
 * [DB Schema]
 * [Wireframe]
 * [Architecture Diagram]
