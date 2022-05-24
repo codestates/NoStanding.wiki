@@ -9,4 +9,4 @@
 * [Api Docs]
 * [Flowchart]
 ## 🛠
-* [Requirements]
+* [Requirements](https://github.com/codestates/NoStanding/wiki/Requirements)
