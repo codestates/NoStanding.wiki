@@ -1,4 +1,4 @@
-.# npm & node Version
+# npm & node Version
 * npm : v8.1.2
 * node : v16.13.1
 
