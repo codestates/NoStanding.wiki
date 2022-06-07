@@ -2,7 +2,9 @@
 
 ***
 * Position: **Back-End(Team Leader)**
-* GitHub : [**Sangkan-K**](https://github.com/Sangkan-K)
+* <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-
+Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
+
 
 
 ***
@@ -12,7 +14,7 @@
 
 ***
 * Position: **Back-End**
-* GitHub : [**Bagyun0107**](https://github.com/BaGyun0107)
+* <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-BaGyun0107-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 
 ***
 </details>
@@ -21,8 +23,7 @@
 
 ***
 * Position: **Front-End**
-* GitHub : [**Sun970324**](https://github.com/Sun970324)
-
+* <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-Sun970324-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 ***
 </details>
 
@@ -30,8 +31,7 @@
 
 ***
 * Position: **Front-End**
-* GitHub : [**gamemakerr**](https://github.com/gamemakerr)
-
+* <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-gamemakerr-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 ***
 </details>
 
