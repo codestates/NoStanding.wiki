@@ -10,7 +10,7 @@
 |Shop|[점주] 가게 정보|
 |Menu|[점주] 가게의 메뉴|
 |Reservation|[고객] 예약 내역, [점주] 예약 현황|
-|Notification|[고객,점주] 실시간 알람|
+|Notification|[고객,점주] 알람|
 |Bookmark|[고객] 즐겨찾기|
 |Review|[고객] 가게 리뷰|
 |ReReview|[점주] 대댓글|
