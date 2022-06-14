@@ -16,7 +16,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 ***
 * Position: **Back-End**
 * <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-BaGyun0107-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
-* Stack : `Node` `Sequelize` `JWT` `Express` `MySQL``Axios`
+* Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 
 ***
 </details>
