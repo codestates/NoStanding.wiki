@@ -1,4 +1,5 @@
-![NoStanding](https://user-images.githubusercontent.com/95732945/170860155-6d836071-d9ff-44d9-be2c-a4ac0e3c77db.png)
+![Nostanding](https://user-images.githubusercontent.com/95732945/173584541-91976838-39d8-45ca-8feb-609f4fe5fd0c.png)
+
 
 ### FRONT
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=JavaScript&logoColor=white" width="150" height="50"/>
