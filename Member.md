@@ -6,7 +6,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Position: **Back-End(Team Leader)**
 * Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 * Contributions :
-  * 
+  * A
 
 ***
 </details>
