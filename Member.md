@@ -27,6 +27,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
        * ejs와 nodemailer를 활용
   * **로그인, 로그아웃**
     * JWT를 이용한 로그인
+    * 로그아웃 시, 쿠키 만료
   * **검색필터링** 
     * 검색과 데이터베이스 간에 띄어쓰기 구분제거 (ex. 서 울 음 식 점 = 서울음식점)
   * **마이페이지 ( 고객 )**
