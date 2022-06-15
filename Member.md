@@ -18,6 +18,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Position: **Back-End**
 * Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 * Contributions :
+  * **스키마 작성**
   * **OAuth 계정연동 회원가입**
   * **회원가입**
     * 중복 확인
