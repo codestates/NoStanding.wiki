@@ -4,7 +4,9 @@
 
 ## Branch
 
-<img width="688" alt="스크린샷 2022-05-09 오후 4 47 12" src="https://user-images.githubusercontent.com/96028990/167364111-74bb8d50-67c2-4ba5-ae36-8cad68cd0f00.png">
+* master : 배포용 Branch
+* Dev : 개발용 Dev (Github 기본 브랜치)
+* feat : 기능 단위에 맞게 나눠서 활용 (Dev에 병합)
 
 ## Lint 규칙
 
