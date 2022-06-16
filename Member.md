@@ -6,7 +6,13 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Position: **Back-End(Team Leader)**
 * Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 * Contributions :
-  * A
+  * **서버 환경 구축** 
+  * **스키마 작성**
+  * **OAuth 계정연동 회원가입**
+  * **카테고리 필터**
+    * 선택 카테고리 별 필터링 된 Data 제공
+
+
 
 ***
 </details>
