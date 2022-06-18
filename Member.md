@@ -72,10 +72,10 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 ***
 * <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-Sun970324-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Position: **Front-End**
-* Stack : `React` `Redux` `Redux Toolkit` `React-Router` `JavaScript` `Styled-Components` `Axios`
+* Stack : `React` `Redux` `Redux Toolkit` `Redux Persist` `React-Router` `JavaScript` `Styled-Components` `Axios`
 * Contributions :
-  * **스키마 작성**
-  * **OAuth 계정연동 회원가입**
+  * **전체 구조 틀 계획**
+  * **OAuth 회원가입 기능**
   * **회원가입**
     * 중복 확인
     * 비밀번호 암호화
@@ -122,7 +122,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 ***
 * <a href="https://github.com/Sangkan-K"><img src="https://img.shields.io/badge/GitHub-gamemakerr-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Position: **Front-End**
-* Stack : `React` `Redux` `Redux Toolkit` `Redux Persist` `React-Router` `JavaScript` `Styled-Components` `Axios`
+* Stack : `React` `Redux` `Redux Toolkit` `React-Router` `JavaScript` `Styled-Components` `Axios`
 * Contributions :
   * 
 
