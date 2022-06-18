@@ -7,6 +7,8 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 * Contributions :
   * **서버 환경 구축** 
+  * **API 문서 작성**
+    * Swagger 활용
   * **스키마 작성**
   * **OAuth 계정연동 회원가입**
   * **카테고리 필터**
@@ -47,6 +49,8 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
 * Stack : `Node` `Sequelize` `JWT` `Express` `MySQL` `Axios`
 * Contributions :
   * **스키마 작성**
+  * **API 문서 작성**
+    * Swagger 활용
   * **OAuth 계정연동 회원가입**
   * **회원가입**
     * 중복 확인
