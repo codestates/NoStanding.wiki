@@ -156,6 +156,9 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
   * **Front**
     * 라우팅 구성 및 중첩라우팅 구성
     * React-Redux를 통한 State 관리
+    * 헤더
+      *헤더 구현
+      *로그인 모달 창 구현
     * 메인페이지
       * 구조 및 CSS
       * react-slick 이용한 자동 슬라이드 구현 및 디자인
@@ -167,9 +170,11 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
       * 구조 및 CSS
       * 날짜 별 예약 현황 확인기능 ,예약 취소 기능 구현
       * 고객이 단 리뷰를 보여주고 리리뷰를 작성하는 기능 구현
+      * 점주는 점주의 리리뷰만 삭제 가능하게 구현
       * 가게 정보, 가게 사진, 가게 메뉴 변경 페이지 구현
       * 가게 메뉴 이름,가격,사진 CRUD 기능 구현
       * 가게 사진 CRUD 기능 구현
+      * 가게 상세정보 변경 기능 구현
       * 알림 기능
       * 회원정보 수정 구현
       * 회원탈퇴
