@@ -34,6 +34,12 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
        * 메뉴 이미지 업로드/삭제 가능(Multer 활용)
        * 사진 정보 수정 , 이미지 업로드/삭제 가능(Multer 활용)
   * **https 배포**
+    * client
+      * S3 , CloudFront 활용
+    * server
+      * EC2 , RDS , ELB 활용
+    * client-server 연결
+      * Router53 활용
 
 ***
 </details>
