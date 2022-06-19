@@ -103,7 +103,6 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
   * **Front**
     * 라우팅 구성 및 중첩라우팅 구성
     * 로딩 인디케이터 구현
-    * 매장 위치 기반 카카오 지도 마커 구현
     * React-Redux를 통한 State 관리
     * 메인페이지
       * 구조 및 CSS
@@ -114,6 +113,7 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
     * 매장 상세 페이지
       * 구조 및 CSS
       * 즐겨찾기 등록/해제
+      * 매장 위치 기반 카카오 지도 마커 구현
       * 예약기능
     * 마이페이지 (고객회원)
       * 구조 및 CSS
