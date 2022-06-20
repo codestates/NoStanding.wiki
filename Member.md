@@ -156,9 +156,9 @@ Sangkan.K-181717?style=for-the-badge&logo=GitHub&logoColor=white"/></a>
   * **Front**
     * 라우팅 구성 및 중첩라우팅 구성
     * React-Redux를 통한 State 관리
-    *헤더
-      *헤더 구현
-      *로그인 모달 창 구현
+    * 헤더
+      * 헤더 구현
+      * 로그인 모달 창 구현
     * 메인페이지
       * 구조 및 CSS
       * react-slick 이용한 자동 슬라이드 구현 및 디자인
