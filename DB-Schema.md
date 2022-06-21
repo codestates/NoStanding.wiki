@@ -1,7 +1,6 @@
 * [DB Schema](https://dbdiagram.io/d/62942ef6f040f104c1bb60ce)
 
-
-![Nostanding](https://user-images.githubusercontent.com/95732945/172126433-234be1ff-8657-47a5-a3b6-d55d550eec60.png)
+![스키마](https://user-images.githubusercontent.com/95732945/174695494-e8052026-aa78-4163-83ba-82fd8bd47069.png)
 
 
 |테이블 명|테이블 설명|
